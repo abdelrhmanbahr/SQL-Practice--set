@@ -5,7 +5,7 @@
 
 ## What's inside
 
-- `sql_practice_questions.md`: the 22 questions, no answers.
+- `sql_practice_questions.md.txt`: the 22 questions, no answers.
 - `sql_practice_answers.md`: the same questions, each with the query and a short note on what it teaches or where people usually slip.
 
 Work through the questions first, then check yourself against the answers.
